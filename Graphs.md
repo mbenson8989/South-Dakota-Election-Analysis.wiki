@@ -1,12 +1,10 @@
-# Graphs
-
 > **\*2026 ballots cast come from the SD Secretary of State results site, which still labels them unofficial.** 2026 governor vote counts are certified (SD State Canvass Board, Nov 10, 2026). Governor race unless a page says otherwise. Votes are votes for the Democratic candidate, not a count of registered Democrats who voted. Registration is **active** registered voters by party (SOS reports of Nov 8, 2022 and Nov 3, 2026). These pages measure a pattern; they make no claim about intent, fraud or cause.
 
 ## 1. Democratic vote share vs registration share
 
-![Each dot is a county. Dots above the dotted line have a positive gap (vote share above registration share): 42 of 66 in 2022 and 62 of 66 in 2026*.](https://raw.githubusercontent.com/mbenson8989/South-Dakota-Election-Analysis/main/SD_dem_vote_share_vs_registration_share_2022_2026.png)
+![Each dot is a county. Dots above the dotted line have a positive gap (vote share above registration share): 42 of 66 in 2022 and 62 of 66 in 2026\*.](https://raw.githubusercontent.com/mbenson8989/South-Dakota-Election-Analysis/main/SD_dem_vote_share_vs_registration_share_2022_2026.png)
 
-*Each dot is a county. Dots above the dotted line have a positive gap (vote share above registration share): 42 of 66 in 2022 and 62 of 66 in 2026*.*
+*Each dot is a county. Dots above the dotted line have a positive gap (vote share above registration share): 42 of 66 in 2022 and 62 of 66 in 2026\*.*
 
 ## 2. ΔG by county (population order)
 
@@ -22,21 +20,21 @@
 
 ## 4. ΔG vs population: precinct vs vote-center counties
 
-![Vote-center counties (squares) shifted less than precinct counties: mean ΔG +2.61 vs +5.31*.](https://raw.githubusercontent.com/mbenson8989/South-Dakota-Election-Analysis/main/SD_deltaG_vs_population_precinct_vs_vote_center.png)
+![Vote-center counties (squares) shifted less than precinct counties: mean ΔG +2.61 vs +5.31\*.](https://raw.githubusercontent.com/mbenson8989/South-Dakota-Election-Analysis/main/SD_deltaG_vs_population_precinct_vs_vote_center.png)
 
-*Vote-center counties (squares) shifted less than precinct counties: mean ΔG +2.61 vs +5.31*.*
+*Vote-center counties (squares) shifted less than precinct counties: mean ΔG +2.61 vs +5.31\*.*
 
 ## 5. County slope chart
 
-![Each gray line is one county, gap 2022 to gap 2026*. Orange: the five largest increases; dark blue: the five most negative 2022 gaps.](https://raw.githubusercontent.com/mbenson8989/South-Dakota-Election-Analysis/main/SD_county_slope_chart_2022_2026_Dem_surplus.png)
+![Each gray line is one county, gap 2022 to gap 2026\*. Orange: the five largest increases; dark blue: the five most negative 2022 gaps.](https://raw.githubusercontent.com/mbenson8989/South-Dakota-Election-Analysis/main/SD_county_slope_chart_2022_2026_Dem_surplus.png)
 
-*Each gray line is one county, gap 2022 to gap 2026*. Orange: the five largest increases; dark blue: the five most negative 2022 gaps.*
+*Each gray line is one county, gap 2022 to gap 2026\*. Orange: the five largest increases; dark blue: the five most negative 2022 gaps.*
 
 ## 6. Forward surplus fit
 
-![Gap against Democratic registration share, with the fitted lines for 2022 and 2026*. The lines are nearly flat: registration share barely predicts the gap in South Dakota.](https://raw.githubusercontent.com/mbenson8989/South-Dakota-Election-Analysis/main/SD_surplus_vs_Dem_registration_fit_2022_2026.png)
+![Gap against Democratic registration share, with the fitted lines for 2022 and 2026\*. The lines are nearly flat: registration share barely predicts the gap in South Dakota.](https://raw.githubusercontent.com/mbenson8989/South-Dakota-Election-Analysis/main/SD_surplus_vs_Dem_registration_fit_2022_2026.png)
 
-*Gap against Democratic registration share, with the fitted lines for 2022 and 2026*. The lines are nearly flat: registration share barely predicts the gap in South Dakota.*
+*Gap against Democratic registration share, with the fitted lines for 2022 and 2026\*. The lines are nearly flat: registration share barely predicts the gap in South Dakota.*
 
 ## 7. Stacked share bars with registration loss
 
@@ -58,9 +56,9 @@
 
 ## 8. Vote-share gain bars sorted by 2022 Democratic share
 
-![All 66 counties sorted by 2022 Democratic vote share: 2022 share and the 2022 to 2026* gain side by side. A county’s 2022 share does not predict its gain.](https://raw.githubusercontent.com/mbenson8989/South-Dakota-Election-Analysis/main/SD_2022_Dem_share_vs_gain_paired_bars.png)
+![All 66 counties sorted by 2022 Democratic vote share: 2022 share and the 2022 to 2026\* gain side by side. A county’s 2022 share does not predict its gain.](https://raw.githubusercontent.com/mbenson8989/South-Dakota-Election-Analysis/main/SD_2022_Dem_share_vs_gain_paired_bars.png)
 
-*All 66 counties sorted by 2022 Democratic vote share: 2022 share and the 2022 to 2026* gain side by side. A county’s 2022 share does not predict its gain.*
+*All 66 counties sorted by 2022 Democratic vote share: 2022 share and the 2022 to 2026\* gain side by side. A county’s 2022 share does not predict its gain.*
 
 ## 9. Implied extra votes, in-band 29
 

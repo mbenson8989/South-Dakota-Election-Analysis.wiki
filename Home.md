@@ -8,7 +8,7 @@ Method developed by Morissa Benson. Data: South Dakota Secretary of State (SOS) 
 
 South Dakota has **no Cedar-County-style audit** page. There is no county manual-audit record in this work. South Dakota uses the **same reverse-factoring method** that was applied in the Cedar County audit work: the gap, ΔG, the registration-decline step, and solving backward for implied (offset) votes. South Dakota has **no all-mail counties**: voters use precinct polling places or, in 12 counties, vote centers, with no-excuse absentee voting statewide.
 
-## Pages
+## Contents
 
 1. [Reverse Math](https://github.com/mbenson8989/South-Dakota-Election-Analysis/wiki/Reverse-Math): the equation step by step, the band of 29 counties, and implied extra votes
 2. [Locked South Dakota Formula](https://github.com/mbenson8989/South-Dakota-Election-Analysis/wiki/Locked-South-Dakota-Formula): the equation, with a blank fill-in template

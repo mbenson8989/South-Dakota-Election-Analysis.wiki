@@ -1,5 +1,3 @@
-# Floor and Ceiling
-
 > **\*2026 ballots cast come from the SD Secretary of State results site, which still labels them unofficial.** 2026 governor vote counts are certified (SD State Canvass Board, Nov 10, 2026). Governor race unless a page says otherwise. Votes are votes for the Democratic candidate, not a count of registered Democrats who voted. Registration is **active** registered voters by party (SOS reports of Nov 8, 2022 and Nov 3, 2026). These pages measure a pattern; they make no claim about intent, fraud or cause.
 
 ## How to read floor and ceiling counties
@@ -51,7 +49,9 @@ S = m × (D ÷ 100) + b, where S = gap (points) and D = Democratic active-regist
 
 The fit is weak: registration share explains about 1–2% of the county-to-county differences in the gap (24% of counties within ±2 points of the 2022 line, 15% in 2026). The change fit is the only significant slope, and it leans on Oglala Lakota.
 
-### Regional constants: NE / IA / KS comparison (labeled; fitted the same way from each state's own county files)
+### Regional constants: NE / IA / KS comparison
+
+Labeled comparison only: each state's constants are fitted the same way from that state's own county files.
 
 | State | 2022 m | 2022 b | 2026 m | 2026 b |
 |---|---|---|---|---|
