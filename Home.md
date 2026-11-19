@@ -14,6 +14,7 @@ South Dakota has **no Cedar-County-style audit** page. There is no county manual
 2. [Locked South Dakota Formula](https://github.com/mbenson8989/South-Dakota-Election-Analysis/wiki/Locked-South-Dakota-Formula): the equation, with a blank fill-in template
 3. [Floor and Ceiling](https://github.com/mbenson8989/South-Dakota-Election-Analysis/wiki/Floor-and-Ceiling): floor and ceiling counties, the fitted South Dakota constants, counties to narrow out
 4. [Graphs](https://github.com/mbenson8989/South-Dakota-Election-Analysis/wiki/Graphs): vote share vs registration share, ΔG and residual by county in population order, stacked bars, slope chart
+5. [South Dakota County PDF Information](https://github.com/mbenson8989/South-Dakota-Election-Analysis/wiki/South-Dakota-County-PDF-Information): downloadable 66-county PDF table of Democratic registration, Democratic governor votes and total ballots, 2022 vs 2026
 
 ## Statewide at a glance
 
