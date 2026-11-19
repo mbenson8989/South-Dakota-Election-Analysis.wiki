@@ -1,5 +1,25 @@
 > **\*2026 ballots cast come from the SD Secretary of State results site, which still labels them unofficial.** 2026 governor vote counts are certified (SD State Canvass Board, Nov 10, 2026). Governor race unless a page says otherwise. Votes are votes for the Democratic candidate, not a count of registered Democrats who voted. Registration is **active** registered voters by party (SOS reports of Nov 8, 2022 and Nov 3, 2026). These pages measure a pattern; they make no claim about intent, fraud or cause.
 
+## South Dakota fitted equation (final)
+
+```
+South Dakota equation:  ΔG = +0.10 + 1.07 × (Dem registration-share drop, points)
+Four decimals:          ΔG = +0.0972 + 1.0674 × (Dem registration-share drop, points)
+```
+
+| Item | Rounded | 4 decimals |
+|---|---|---|
+| Constant (intercept) | +0.10 | +0.0972 |
+| Multiplier (slope) | 1.07 | 1.0674 |
+| Slope standard error | 0.17 | 0.1744 |
+| R² | 0.37 | 0.3692 |
+
+Fitted by least squares across all 66 counties (n = 66): 2022 to 2026 governor race, active registration, locked gap formula. Registration-share drop = R 2022 − R 2026, in points.
+
+**What it means:** across South Dakota's counties, each 1-point drop in Democratic registration share goes with about 1.07 points of ΔG, starting from about +0.10 when the share does not fall. The fit explains about 37% of the county-to-county differences in ΔG.
+
+**Worked example: Minnehaha.** R fell from 28.22 to 24.83, a drop of 3.3890 points. Predicted ΔG = +0.0972 + 1.0674 × 3.3890 = +3.71. Actual ΔG = +5.62\*. Difference from the fitted line (actual − predicted) = +1.91\*. This difference is not the line-11 residual in the template below, which is ΔG minus the registration-share drop.
+
 ## The equation
 
 - **S** (Democratic vote share) = Democratic governor votes ÷ total ballots cast × 100
