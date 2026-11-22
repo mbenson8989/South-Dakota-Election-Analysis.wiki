@@ -10,6 +10,8 @@ South Dakota has **no Cedar-County-style audit** page. There is no county manual
 
 ## Contents
 
+New here? Start with [README: Start Here](https://github.com/mbenson8989/South-Dakota-Election-Analysis/wiki/README), a plain-language guide to this wiki.
+
 1. [Reverse Math](https://github.com/mbenson8989/South-Dakota-Election-Analysis/wiki/Reverse-Math): the equation step by step, the band of 29 counties, and implied extra votes
 2. [Locked South Dakota Formula](https://github.com/mbenson8989/South-Dakota-Election-Analysis/wiki/Locked-South-Dakota-Formula): the equation, with a blank fill-in template
 3. [Floor and Ceiling](https://github.com/mbenson8989/South-Dakota-Election-Analysis/wiki/Floor-and-Ceiling): floor and ceiling counties, the fitted South Dakota constants, counties to narrow out
