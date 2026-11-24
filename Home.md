@@ -2,6 +2,8 @@
 
 > **\*2026 ballots cast come from the SD Secretary of State results site, which still labels them unofficial.** 2026 governor vote counts are certified (SD State Canvass Board, Nov 10, 2026). Governor race unless a page says otherwise. Votes are votes for the Democratic candidate, not a count of registered Democrats who voted. Registration is **active** registered voters by party (SOS reports of Nov 8, 2022 and Nov 3, 2026). These pages measure a pattern; they make no claim about intent, fraud or cause.
 
+**[Resources](https://github.com/mbenson8989/South-Dakota-Election-Analysis/wiki/Resources): the Attorney General report, county auditor letters, Secretary of State data sources, voting equipment by county, shareable graphics and the laws cited, all in one place.**
+
 Method developed by Morissa Benson. Data: South Dakota Secretary of State (SOS) official 2022 state canvass, 2026 State Canvass (certified Nov 10, 2026), SOS results-site turnout exports, and SOS voter registration by county reports. Population: U.S. Census Bureau Vintage 2025. Compiled 19 Nov 2026.
 
 ## How South Dakota differs
@@ -17,6 +19,7 @@ New here? Start with [README: Start Here](https://github.com/mbenson8989/South-D
 3. [Floor and Ceiling](https://github.com/mbenson8989/South-Dakota-Election-Analysis/wiki/Floor-and-Ceiling): floor and ceiling counties, the fitted South Dakota constants, counties to narrow out
 4. [Graphs](https://github.com/mbenson8989/South-Dakota-Election-Analysis/wiki/Graphs): vote share vs registration share, ΔG and residual by county in population order, stacked bars, slope chart
 5. [South Dakota County PDF Information](https://github.com/mbenson8989/South-Dakota-Election-Analysis/wiki/South-Dakota-County-PDF-Information): downloadable 66-county PDF table of Democratic registration, Democratic governor votes and total ballots, 2022 vs 2026
+6. [Resources](https://github.com/mbenson8989/South-Dakota-Election-Analysis/wiki/Resources): the Attorney General report, county auditor letters, data sources, voting equipment, graphics and laws cited
 
 ## Statewide at a glance
 
